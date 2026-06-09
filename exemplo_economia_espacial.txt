@@ -1,0 +1,35 @@
+DOCUMENTO DE EXEMPLO - ECONOMIA ESPACIAL E MONITORAMENTO AMBIENTAL
+
+Documento de teste para demonstrar o assistente RAG.
+Substitua por documentos reais da NASA, INPE, ESA ou IPCC.
+
+1. SATELITES E MONITORAMENTO CLIMATICO
+Satelites de observacao da Terra coletam dados sobre temperatura da superficie,
+cobertura de nuvens, niveis de gelo polar e concentracao de gases na atmosfera.
+Esses dados permitem prever padroes climaticos e monitorar mudancas ambientais
+ao longo do tempo. Satelites como os da serie Landsat operam ha decadas,
+formando o registro continuo mais longo de imagens da superficie terrestre.
+
+2. AGRICULTURA INTELIGENTE POR SATELITE
+A agricultura de precisao usa imagens de satelite para monitorar a saude das
+plantacoes atraves do indice de vegetacao (NDVI). Agricultores recebem alertas
+sobre estresse hidrico, pragas e necessidade de irrigacao. Isso reduz o uso de
+agua e fertilizantes, aumentando a produtividade e diminuindo o impacto ambiental.
+
+3. DESASTRES NATURAIS E RESPOSTA RAPIDA
+Satelites detectam queimadas, enchentes e desmatamento quase em tempo real.
+No Brasil, o INPE monitora a Amazonia com sistemas de alerta de desmatamento.
+Essas informacoes ajudam autoridades a responder mais rapido a emergencias
+ambientais e a planejar acoes de mitigacao.
+
+4. EXPLORACAO ESPACIAL E NOVA ECONOMIA
+A nova economia espacial inclui empresas privadas que lancam satelites a custos
+muito menores que no passado. Constelacoes de pequenos satelites fornecem
+internet, imagens e dados em escala global. Esse mercado cresce rapidamente e
+abre oportunidades em telecomunicacoes, agricultura, logistica e meio ambiente.
+
+5. MUDANCAS CLIMATICAS
+Dados de satelite mostram o aumento do nivel do mar, o derretimento de geleiras
+e o aumento da temperatura media global. Esses registros sao fundamentais para
+relatorios climaticos internacionais e para orientar politicas publicas de
+adaptacao e reducao de emissoes de carbono.
