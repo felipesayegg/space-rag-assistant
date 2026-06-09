@@ -1,4 +1,5 @@
 # 🚀 Space Intelligence Assistant
+# https://github.com/felipesayegg/space-rag-assistant.git
 
 Assistente inteligente com arquitetura **RAG** (Retrieval-Augmented Generation)
 para responder perguntas sobre documentos da **nova economia espacial** — clima,
